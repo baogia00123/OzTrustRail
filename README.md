@@ -1,6 +1,6 @@
-# TrustRail AU — Starter Monorepo
+# OzTrustRail — TrustRail AU Starter Monorepo
 
-Bank‑grade decisions powered by CAMARA network APIs. This starter includes minimal services, a React dashboard, and infra stubs.
+Network-Verified Risk & Context Platform using CAMARA APIs. Bank‑grade decisions powered by CAMARA network APIs. This starter includes minimal services, a React dashboard, and infra stubs.
 
 ## Quick start
 
