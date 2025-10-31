@@ -1,0 +1,25 @@
+{
+  "name": "@trustrrail/policy",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "dist/server.js",
+  "types": "dist/server.d.ts",
+  "scripts": {
+    "dev": "ts-node-esm src/server.ts",
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "start": "node dist/server.js"
+  },
+  "dependencies": {
+    "fastify": "^4.27.2",
+    "@fastify/cors": "^9.0.1",
+    "pino": "^9.4.0",
+    "@trustrrail/shared": "workspace:*",
+    "yaml": "^2.5.1",
+    "axios": "^1.7.7"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "typescript": "^5.6.3"
+  }
+}

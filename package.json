@@ -1,0 +1,30 @@
+{
+  "name": "trustrrail-au-starter",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "services/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm-run-all --parallel dev:*",
+    "dev:dashboard": "npm --workspace apps/dashboard run dev",
+    "dev:demo": "npm --workspace apps/demo-merchant run dev",
+    "dev:authz": "npm --workspace services/authz-gw run dev",
+    "dev:signals": "npm --workspace services/signals run dev",
+    "dev:policy": "npm --workspace services/policy run dev",
+    "dev:receipts": "npm --workspace services/receipts run dev",
+    "dev:consent": "npm --workspace services/consent-vault run dev",
+    "dev:timeline": "npm --workspace services/timeline-api run dev",
+    "typecheck": "npm-run-all --continue-on-error --aggregate-output --silent typecheck:*",
+    "typecheck:services": "tsc -b services/*",
+    "typecheck:apps": "tsc -b apps/* || true",
+    "build": "npm-run-all build:*",
+    "build:services": "tsc -b services/*",
+    "build:packages": "tsc -b packages/*"
+  },
+  "devDependencies": {
+    "npm-run-all": "^4.1.5",
+    "typescript": "^5.6.3"
+  }
+}

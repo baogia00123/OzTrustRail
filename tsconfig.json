@@ -1,0 +1,13 @@
+{
+  "files": [],
+  "references": [
+    { "path": "packages/shared" },
+    { "path": "packages/sdk-web" },
+    { "path": "services/authz-gw" },
+    { "path": "services/signals" },
+    { "path": "services/policy" },
+    { "path": "services/receipts" },
+    { "path": "services/consent-vault" },
+    { "path": "services/timeline-api" }
+  ]
+}

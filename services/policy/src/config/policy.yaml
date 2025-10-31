@@ -1,0 +1,13 @@
+version: v1
+scoring:
+  add:
+    NV_TRUE: 70
+    SIMSWAP_FALSE_7D: 15
+    LOC_IN_RADIUS: 15
+  subtract:
+    SIMSWAP_TRUE_7D: 50
+    LOC_OUT_OF_RADIUS: 35
+    ROAMING_TRUE: 5
+thresholds:
+  auto_approve: 90
+  review: 40
